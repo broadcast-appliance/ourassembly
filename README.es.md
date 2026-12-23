@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
 Una asamblea se traba siempre en lo mismo: si alcanzan los presentes, a quién le toca hablar, cuántos votaron a
@@ -33,11 +33,11 @@ favor. OurAssembly tiene esas respuestas a la vista, desde que llega el primero 
 - **Pedir lo que necesitás con tus palabras.** «Cargá el padrón de socios», «¿Quiénes no votaron todavía?». El
   asistente incluido contesta y lo hace.
 
-## Arrancá con una asamblea armada, no con una pantalla vacía
-
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
 </p>
+
+## Arrancá con una asamblea armada, no con una pantalla vacía
 
 | Plantilla | Para cuándo |
 |---|---|
@@ -51,7 +51,7 @@ terminar.
 Cuatro temas cambian todo el aspecto con un clic: Voto, Barrio, Cooperativa y Noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
 </p>
 
 Antes de confiar en la asistencia y el voto a distancia, fijate qué piden tu estatuto y la ley de tu lugar.

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
 An assembly gets stuck on the same questions: are we enough, whose turn is it, how many voted in favour.
@@ -34,11 +34,11 @@ OurAssembly keeps the answers in view from the first arrival to the report for t
 - **Ask for what you need in plain words.** "Load the member roll", "Who has not voted yet?". The built-in
   assistant answers and does it.
 
-## Start from an assembly, not from a blank screen
-
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
+
+## Start from an assembly, not from a blank screen
 
 | Template | When to use it |
 |---|---|
@@ -51,7 +51,7 @@ Six steps take you from the notice of meeting to the report: prepare, call, chec
 Four themes change the whole look with one click: Vote, Neighborhood, Cooperative and Night.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
+  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
 </p>
 
 Check what your bylaws and local law require for remote attendance and voting before you rely on them.
