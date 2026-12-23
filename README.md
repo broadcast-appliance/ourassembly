@@ -66,12 +66,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/asambleas.git
+git clone https://github.com/broadcast-appliance/ourassembly.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../asambleas/BASE)"
+git checkout "$(cat ../ourassembly/BASE)"
 make deps
-make app VERSION_ARCHIVO=../asambleas/version.json BUILD_DIR=build/asambleas
+make app VERSION_ARCHIVO=../ourassembly/version.json BUILD_DIR=build/ourassembly
 ```
 
 These commands are for a Mac. The
