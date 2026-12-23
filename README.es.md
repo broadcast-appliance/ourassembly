@@ -1,6 +1,6 @@
 [English](README.md) · **Español**
 
-<h1 align="center">Broadcast Appliance Asambleas</h1>
+<h1 align="center">OurAssembly</h1>
 
 <p align="center">
   <strong>Quién vino, si hay quórum y cómo salió cada voto.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.png" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
 </p>
 
 Una asamblea se traba siempre en lo mismo: si alcanzan los presentes, a quién le toca hablar, cuántos votaron a
-favor. Asambleas tiene esas respuestas a la vista, desde que llega el primero hasta el informe para el acta.
+favor. OurAssembly tiene esas respuestas a la vista, desde que llega el primero hasta el informe para el acta.
 
 ## Qué podés hacer
 
@@ -35,6 +35,10 @@ favor. Asambleas tiene esas respuestas a la vista, desde que llega el primero ha
 
 ## Arrancá con una asamblea armada, no con una pantalla vacía
 
+<p align="center">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+</p>
+
 | Plantilla | Para cuándo |
 |---|---|
 | **Asamblea con votación** | Padrón, quórum y resultado |
@@ -47,7 +51,7 @@ terminar.
 Cuatro temas cambian todo el aspecto con un clic: Voto, Barrio, Cooperativa y Noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.png" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
 </p>
 
 Antes de confiar en la asistencia y el voto a distancia, fijate qué piden tu estatuto y la ley de tu lugar.
@@ -62,12 +66,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/asambleas.git
+git clone https://github.com/broadcast-appliance/ourassembly.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../asambleas/BASE)"
+git checkout "$(cat ../ourassembly/BASE)"
 make deps
-make app VERSION_ARCHIVO=../asambleas/version.json BUILD_DIR=build/asambleas
+make app VERSION_ARCHIVO=../ourassembly/version.json BUILD_DIR=build/ourassembly
 ```
 
 Estos comandos son para Mac. La
@@ -83,7 +87,7 @@ herramientas hacen falta antes y los pasos para Windows.
 
 ## Cómo está hecho
 
-Asambleas es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
+OurAssembly es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
 libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
 repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
 colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.

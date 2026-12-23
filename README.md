@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Asambleas</h1>
+<h1 align="center">OurAssembly</h1>
 
 <p align="center">
   <strong>Who came, whether there is a quorum, and how each vote went.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
 An assembly gets stuck on the same questions: are we enough, whose turn is it, how many voted in favour.
-Asambleas keeps the answers in view from the first arrival to the report for the minutes.
+OurAssembly keeps the answers in view from the first arrival to the report for the minutes.
 
 ## What you can do
 
@@ -36,6 +36,10 @@ Asambleas keeps the answers in view from the first arrival to the report for the
 
 ## Start from an assembly, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
 | **Assembly with voting** | Roll, quorum and result |
@@ -47,7 +51,7 @@ Six steps take you from the notice of meeting to the report: prepare, call, chec
 Four themes change the whole look with one click: Vote, Neighborhood, Cooperative and Night.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 Check what your bylaws and local law require for remote attendance and voting before you rely on them.
@@ -62,12 +66,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/asambleas.git
+git clone https://github.com/broadcast-appliance/ourassembly.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../asambleas/BASE)"
+git checkout "$(cat ../ourassembly/BASE)"
 make deps
-make app VERSION_ARCHIVO=../asambleas/version.json BUILD_DIR=build/asambleas
+make app VERSION_ARCHIVO=../ourassembly/version.json BUILD_DIR=build/ourassembly
 ```
 
 These commands are for a Mac. The
@@ -83,7 +87,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Asambleas is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurAssembly is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.
