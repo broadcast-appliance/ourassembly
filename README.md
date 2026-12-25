@@ -1,63 +1,119 @@
-**English** · [Español](README.es.md)
-
-<h1 align="center">OurAssembly</h1>
-
 <p align="center">
-  <strong>Who came, whether there is a quorum and how each vote turned out. And at the end, the minutes to sign.</strong><br>
-  For the assembly of a condominium, a cooperative, a club or a union, with people in the room and at home.
+  <img alt="OurAssembly. Who came, whether there is a quorum and how each vote turned out. And at the end, the minutes to sign." src="docs/art/en/hero.webp" width="100%">
 </p>
 
 <p align="center">
-  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-orange">
-  <img alt="Windows and macOS" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS-1d56c9">
-  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-2ea44f"></a>
+  <strong>English</strong> · <a href="README.es.md">Español</a><br><br>
+  <a href="https://github.com/broadcast-appliance/ourassembly/releases"><img alt="Download for Windows or Mac" src="https://img.shields.io/badge/Download-Windows%20%C2%B7%20Mac-ff6a2b?style=for-the-badge"></a>
+  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-555?style=for-the-badge">
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-2ea44f?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
+  <a href="#what-you-can-do">What it does</a> ·
+  <a href="#get-it">Get it</a> ·
+  <a href="#good-to-know">Good to know</a> ·
+  <a href="#the-family">The family</a>
 </p>
 
-An assembly always gets stuck on the same things: whether enough people came, how many proxies each one brought,
+**For the assembly of a condominium, a cooperative, a club or a union, with people in the room and at home.** An assembly always gets stuck on the same things: whether enough people came, how many proxies each one brought,
 whether someone who owes can vote, how many voted in favor. OurAssembly keeps those answers in sight, from the first
 arrival to the signature on the minutes.
 
-## What you can do
-
-- **Paste the list and receive people at the door.** Copy your spreadsheet once. When someone arrives, find them by
-  surname or unit, mark them and give them their code to vote.
-- **Count the way your bylaws say.** Per person, per unit or by coefficient; first and second call; a limit on
-  proxies; debtors who vote or don't; simple majority, two thirds or whatever each item needs.
-- **Watch the quorum live.** It goes up with each arrival and down with each departure. If it is lost, you are told.
-- **Use the Bosch microphones on the table.** If your room has them, opening one brings up the name and the camera of
-  whoever is speaking, and you can always switch to manual. So far it is tested with simulated equipment.
-- **Vote on the phone, once each.** A QR code and a personal code. Whoever brings proxies votes for each one. Remote
-  members vote from home, and those without a phone vote by show of hands or at the desk.
-- **Keep it secret and still prove it.** In a secret vote nobody sees how someone else voted, and the count stays
-  hidden until it closes. Each voter gets a receipt they can look up later on the page or in the minutes.
-- **Finish with the minutes done.** The times, who was there, the proxies, the quorum, each vote and whatever someone
-  asked to have recorded. Open them to print or in Word.
-- **A folder in case someone disputes them.** It gathers the minutes, the attendance and the recordings with a fingerprint
-  of each file, and a record to sign. Months later anyone can check whether something changed, without internet.
-- **Stream it to members only.** On YouTube, with a link that doesn't come up in searches. The recording stays on
-  your computer.
-- **Ask for what you need in your own words.** "Load the member list", "Who hasn't voted yet?". The built-in
-  assistant answers and does it.
-
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
+  <img alt="The program opening, the start screen with its templates, the work screen and the four themes" src="docs/art/en/tour.gif" width="100%">
 </p>
 
+## What you can do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/clipboard-list.svg" width="36" height="36" alt=""><br>
+      <strong>Paste the list and receive people at the door</strong><br>
+      Copy your spreadsheet once. When someone arrives, find them by surname or unit, mark them and give them their code to vote.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/calculator.svg" width="36" height="36" alt=""><br>
+      <strong>Count the way your bylaws say</strong><br>
+      Per person, per unit or by coefficient; first and second call; a limit on proxies; debtors who vote or don't; simple majority, two thirds or whatever each item needs.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/users.svg" width="36" height="36" alt=""><br>
+      <strong>Watch the quorum live</strong><br>
+      It goes up with each arrival and down with each departure. If it is lost, you are told.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/mic.svg" width="36" height="36" alt=""><br>
+      <strong>Use the Bosch microphones on the table</strong><br>
+      If your room has them, opening one brings up the name and the camera of whoever is speaking, and you can always switch to manual. So far it is tested with simulated equipment.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/smartphone.svg" width="36" height="36" alt=""><br>
+      <strong>Vote on the phone, once each</strong><br>
+      A QR code and a personal code. Whoever brings proxies votes for each one. Remote members vote from home, and those without a phone vote by show of hands or at the desk.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/lock-keyhole.svg" width="36" height="36" alt=""><br>
+      <strong>Keep it secret and still prove it</strong><br>
+      In a secret vote nobody sees how someone else voted, and the count stays hidden until it closes. Each voter gets a receipt they can look up later on the page or in the minutes.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/file-check.svg" width="36" height="36" alt=""><br>
+      <strong>Finish with the minutes done</strong><br>
+      The times, who was there, the proxies, the quorum, each vote and whatever someone asked to have recorded. Open them to print or in Word.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/folder-check.svg" width="36" height="36" alt=""><br>
+      <strong>A folder in case someone disputes them</strong><br>
+      It gathers the minutes, the attendance and the recordings with a fingerprint of each file, and a record to sign. Months later anyone can check whether something changed, without internet.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/radio.svg" width="36" height="36" alt=""><br>
+      <strong>Stream it to members only</strong><br>
+      On YouTube, with a link that doesn't come up in searches. The recording stays on your computer.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/sparkles.svg" width="36" height="36" alt=""><br>
+      <strong>Ask for what you need in your own words</strong><br>
+      "Load the member list", "Who hasn't voted yet?". The built-in assistant answers and does it.
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img alt="The page the audience opens on their phone or computer" src="docs/screenshots/en/page.jpg" width="600">
+  <img alt="At work: what the audience sees, the scenes and the tools for the job. On the right, the page the audience opens" src="docs/art/en/in-use.webp" width="100%">
 </p>
 
 ## Start with an assembly already set up, not an empty screen
 
-| Template | When |
-|---|---|
-| **Assembly with voting** | Member list, quorum and result |
-| **Remote assembly** | Members vote from home |
-| **Condominium or club** | Owners or members deciding on what they share |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="docs/art/templates/asamblea-votacion.webp" alt="" width="100%"><br>
+      <strong>Assembly with voting</strong><br>
+      Member list, quorum and result
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/art/templates/asamblea-remota.webp" alt="" width="100%"><br>
+      <strong>Remote assembly</strong><br>
+      Members vote from home
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/art/templates/consorcio.webp" alt="" width="100%"><br>
+      <strong>Condominium or club</strong><br>
+      Owners or members deciding on what they share
+    </td>
+  </tr>
+</table>
 
 Seven steps take you from the notice to the minutes: prepare, members, rules, items, call, live and minutes. During
 the assembly, one big button says what comes next.
@@ -69,19 +125,34 @@ The notice, the documents, the quorum and how each item turned out, with a passw
 Four themes change the whole look with one click: Vote, Neighborhood, Cooperative and Night.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
+  <img alt="The start screen in its four themes" src="docs/art/en/themes.webp" width="100%">
 </p>
 
 Before relying on remote attendance and voting, check what your bylaws and your local law require.
 
-## Try it
+## Get it
 
-> [!NOTE]
-> There is no installer to download yet. The first one will appear under **Releases** in this repository.
-> Until then, you can build it from source.
+| Your computer | What to download from [**Releases**](https://github.com/broadcast-appliance/ourassembly/releases) |
+|---|---|
+| **Windows** 10 (1809) or later, 64-bit | The Windows `.zip`. Unpack it into a folder and open it: nothing gets installed. |
+| **Mac** with Apple Silicon and macOS 13.3 or later | The `.dmg`. Drag it to Applications. |
 
-You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and macOS 13.3 or later.
-With both repositories side by side:
+<details>
+<summary><strong>The first time you open it</strong></summary>
+<br>
+
+- **Windows.** If "Windows protected your PC" shows up, choose *More info → Run anyway*. If the firewall asks, allow
+  access on your network, so that phones can get in.
+- **Mac.** The program is not signed with an Apple certificate. Open it once, then go to *System Settings → Privacy &
+  Security → Open Anyway*. The first start can take about 40 seconds.
+
+</details>
+
+<details>
+<summary><strong>Build it from source</strong></summary>
+<br>
+
+With both repositories side by side, on a Mac:
 
 ```bash
 git clone https://github.com/broadcast-appliance/ourassembly.git
@@ -92,24 +163,42 @@ make deps
 make app VERSION_ARCHIVO=../ourassembly/version.json BUILD_DIR=build/ourassembly
 ```
 
-These commands are for a Mac. The
-[build guide](https://github.com/blairq/broadcast-appliance/blob/master/docs/en/building.md) lists the tools you
+The [build guide](https://github.com/blairq/broadcast-appliance/blob/master/docs/en/building.md) lists the tools you
 need first and the steps for Windows.
+
+</details>
 
 ## Good to know
 
+- **This is a beta.** Rehearse with your own equipment and connection before anything important.
 - **The interface comes in English and Spanish.** You can write to the assistant in your own language.
 - **The assistant uses an account of yours:** Claude or Google Antigravity, or, under "Advanced", OpenCode or
   an API key. Everything else works without it.
-- **This is a beta.** Rehearse with your own equipment and connection before anything important.
 
-## How it is made
+## The family
 
-OurAssembly is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
-production studio. It runs on the same engine and shows only what this job needs. This repository holds the
-settings of the edition; the program's code, and the place to report problems or contribute, is the main
-repository. The files here are generated from it, so changes belong there.
+OurAssembly is one of the ten editions of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free
+live production studio. They all run on the same engine, and each one shows only what its job needs.
 
-## License
+<p align="center">
+  <a href="https://github.com/broadcast-appliance/ourclass#readme"><img alt="OurClass: For teachers" src="docs/art/family/ourclass.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourmeet#readme"><img alt="OurMeet: For teams" src="docs/art/family/ourmeet.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourcouncil#readme"><img alt="OurCouncil: For councils and legislatures" src="docs/art/family/ourcouncil.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourworship#readme"><img alt="OurWorship: For faith communities" src="docs/art/family/ourworship.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourassembly#readme"><img alt="OurAssembly: For co-ops, clubs and condominiums" src="docs/art/family/ourassembly.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/oursummit#readme"><img alt="OurSummit: For conferences and talks" src="docs/art/family/oursummit.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourshow#readme"><img alt="OurShow: For streamers and podcasters" src="docs/art/family/ourshow.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourmatch#readme"><img alt="OurMatch: For clubs and leagues" src="docs/art/family/ourmatch.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/oursigns#readme"><img alt="OurSigns: For shops and waiting rooms" src="docs/art/family/oursigns.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourceremony#readme"><img alt="OurCeremony: For schools and ceremonies" src="docs/art/family/ourceremony.webp" width="19%"></a>
+</p>
 
-Free software under the [GPL-3.0](LICENSE).
+This repository holds the settings of the edition and is generated from the
+[main repository](https://github.com/blairq/broadcast-appliance): the code is there, and so is the place to report
+problems or contribute.
+
+<p align="center">
+  <a href="https://github.com/broadcast-appliance">All the editions</a> ·
+  <a href="docs/IMAGE-PROMPTS.md">How the illustrations were made</a> ·
+  <a href="LICENSE">Free software, GPL-3.0</a>
+</p>
